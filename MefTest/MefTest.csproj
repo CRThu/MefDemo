@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <AssemblyVersion>1.0.3.0</AssemblyVersion>
+    <FileVersion>1.0.3.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.ComponentModel.Composition" Version="6.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MefTest.Core\MefTest.Core.csproj" />
+    <ProjectReference Include="..\MefTest.SampleServiceA\MefTest.SampleServiceA.csproj" />
+    <ProjectReference Include="..\MefTest.SampleServiceB\MefTest.SampleServiceB.csproj" />
+  </ItemGroup>
+
+</Project>
